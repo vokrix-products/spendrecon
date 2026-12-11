@@ -25,7 +25,7 @@ export const Route = createFileRoute('/_authenticated')({
     const welcomeKey = `welcome_sent_${data.session.user.email}`
     if (!localStorage.getItem(welcomeKey)) {
       localStorage.setItem(welcomeKey, '1')
-      fetch('https://web-production-6adc6.up.railway.app/send-welcome', {
+      fetch('https://billing.vokrix.co/send-welcome', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

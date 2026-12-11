@@ -95,7 +95,7 @@ export function Tickets() {
       setPriority('medium')
       setShowForm(false)
       void fetchTickets()
-      fetch('https://web-production-6adc6.up.railway.app/send-support-ticket', {
+      fetch('https://billing.vokrix.co/send-support-ticket', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: user.email, subject: subject.trim(), message: message.trim(), priority, product_name: PRODUCT_NAME }),
